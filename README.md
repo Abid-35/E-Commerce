@@ -1,6 +1,5 @@
 ⚠️ Note: This project is a UI/UX practice clone inspired by e-commerce platforms and does not represent any real company.
 
-
 # 🛒 E-Commerce Frontend Clone
 
 This is a **frontend project inspired by popular e-commerce websites**, built using HTML, CSS, and a bit of JavaScript.  

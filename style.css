@@ -4,7 +4,7 @@
     border: border-box;
 }
 
-/** Navbar **/
+
 .navbar{
     height: 60px;
     background: #0f1111;;
@@ -13,14 +13,12 @@
     align-items: center;
     justify-content: space-evenly;
 }
-/** Box-1 **/
+
 .nav-logo{
     height: 50px;
     width: 100px;
 }
 .logo{
-    background-image: url("on_logo.png");
-    background-size: cover;
     height: 50px;
     width: 100%;
 }
@@ -31,7 +29,7 @@
 .border:hover{
     border: 1.5px solid white;
 }
-/** Box-2 **/
+
 .add-first{
     font-size: 0.85rem;
     color: #cccccc;
@@ -45,7 +43,7 @@
     display: flex;
     align-items: center;
 }
-/** Box-3 **/
+
 .nav-search{
     width:620px;
     height: 40px;
@@ -80,7 +78,7 @@
 .nav-search:hover{
     border: 2px solid orange;
 }
-/** Box-4 **/
+
 .nav-lan i{
     font-size:25px;
 }
@@ -88,7 +86,7 @@
     font-size: 0.85rem;
     font-weight:700;
 }
-/** Box-5 **/
+
 .nav-second{
     font-weight: 700;
     font-size: 0.85rem;
@@ -96,7 +94,7 @@
 span{
     font-size: 0.7rem;
 }
-/** Box-6 **/
+
 .nav-cart i{
     font-size:30px;
 }
@@ -105,7 +103,6 @@ span{
     font-weight:700;
 }
 
-/** Panel **/
 .panel{
     display: flex;
     align-items: center;
@@ -126,7 +123,7 @@ span{
     margin-right: 15px;
 }
 
-/* Image slider */
+
 .hero-slider {
     position: relative;
     height: 450px;
@@ -154,7 +151,7 @@ span{
 }
 .prev { left: 10px; }
 .next { right: 10px; }
-/* Tagline  */
+
 .hero-slider .hero-bar {
     position: absolute;
     bottom: 25px;
@@ -173,14 +170,14 @@ span{
     width: 80%;
     height: 40px;
 }
-/** Shop section **/
+
 .Shop-section{
     display: flex;
     flex-wrap: wrap;
     justify-content: space-evenly;
     background-color: #e2e7e6;
 }
-/** Box 1 **/
+
 .box-a{
     height: 400px;
     width: 23%;
@@ -202,7 +199,6 @@ span{
     color: #007185;
 }
 
- /** Box 2 **/
 .box-b {
     height: 400px;
     width: 23%;
@@ -244,7 +240,7 @@ span{
   align-items: center;
   justify-content: center;
 }
-/** Footer **/
+
 footer{
     margin-top: 15px;
 }
@@ -284,8 +280,6 @@ ul a{
 
 }
 .logo{
-    background-image: url("zon_logo.png");
-    background-size: cover;
     height: 50px;
     width: 100px;
 }
